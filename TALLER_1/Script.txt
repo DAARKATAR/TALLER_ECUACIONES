@@ -1,0 +1,32 @@
+TALLER 1: ECUACIONES DIFERENCIALES LINEALES - CRECIMIENTO POBLACIONAL
+
+1. La población de una comunidad aumenta a una tasa que es
+proporcional al número de personas presente en el tiempo
+t. Si una población inicial Po se ha duplicado en 5 años,
+¿cuánto tardará en triplicarse?, ¿y en cuadruplicarse?
+
+--------------------------------------------------------------------------------
+SOLUCION MATEMATICA:
+
+Modelo: dP/dt = kP
+Solucion: P(t) = Po * e^(kt)
+
+1. Determinar k:
+P(5) = 2*Po
+2*Po = Po * e^(5k)
+2 = e^(5k)
+ln(2) = 5k
+k = ln(2)/5 ~= 0.1386
+
+2. Tiempo para triplicarse (3*Po):
+3*Po = Po * e^(kt)
+3 = e^(kt)
+ln(3) = kt
+t = ln(3)/k = 5 * ln(3) / ln(2) ~= 7.92 años
+
+3. Tiempo para cuadruplicarse (4*Po):
+4*Po = Po * e^(kt)
+4 = e^(kt)
+ln(4) = kt
+t = ln(4)/k = 5 * ln(4) / ln(2) = 5 * 2 * ln(2) / ln(2) = 10 años
+--------------------------------------------------------------------------------
